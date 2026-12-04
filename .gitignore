@@ -1,0 +1,41 @@
+# Ambientes e caches Python / IDE
+.venv/
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+logs/
+*.log
+scratch/
+.pytest_cache/
+.gemini/
+.idea/
+.vscode/
+
+# Segredos, tokens e credenciais locais (NUNCA commitar)
+.env
+.env.*
+config/sp_token_cache.json
+config/google_ai.json
+config/secret.key
+config/auth.xml
+config/config.xml
+config/general_settings.json
+config/saved_emails.json
+config/temp_*.pdf
+config/_tmp_*
+TempProfile*
+**/TempProfile*
+profiles_chrome/
+**/profiles_chrome/
+
+# Manter docs/ completo rastreado para o GitHub Pages (PDFs, Planilhas, Logos e Rich Sheets)
+!docs/
+!docs/**
+!docs/reports/
+!docs/reports/**
+!docs/assets/
+!docs/assets/**
+!docs/sheets/
+!docs/sheets/**

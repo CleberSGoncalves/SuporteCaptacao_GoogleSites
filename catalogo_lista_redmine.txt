@@ -1,0 +1,69 @@
+Nome:	Redmine
+Endereço Web:	https://adgbl.sharepoint.com/sites/suportecaptacao/Lists/Redmine/AllItems.aspx
+
+Catálogo de Colunas — Lista "Redmine"
+
+=========================================================================================================================================================
+
+CATÁLOGO DE COLUNAS - LISTA REDMINE (SHAREPOINT -> GOOGLE)
+
+Origem: https://adgbl.sharepoint.com/sites/suportecaptacao/Lists/Redmine/AllItems.aspx
+
+=========================================================================================================================================================
+
+
+
+#   | Nome da Coluna (PascalCase)    | Tipo no SharePoint                           | Categoria / Observação para Migração Google
+
+----+--------------------------------+----------------------------------------------+------------------------------------------------------------------
+
+01  | Indicadores de Prazos e Etapa  | Texto com uma linha                          | Atributo / Metadado (única coluna fora do padrão PascalCase)
+02  | Praca                          | Texto com uma linha                          | Dimensão / Localidade
+03  | Veiculo                        | Texto com uma linha                          | Dimensão / Canal
+04  | Redmine                        | Texto com uma linha                          | Identificador / Chave do Chamado
+05  | DataInicio                     | Data e Hora                                  | Data / Marco Temporal
+06  | DataFim                        | Data e Hora                                  | Data / Marco Temporal
+07  | LiderHoraAlocacao              | Data e Hora                                  | Data / Marco Temporal
+08  | TituloTarefa                   | Texto com uma linha                          | Descrição / Título
+09  | RedmineStatus                  | Texto com uma linha                          | Status / Etapa
+10  | AreaRequisitante               | Texto com uma linha                          | Dimensão / Origem
+11  | DataPrevisao                   | Data e Hora                                  | Data / Marco Temporal
+12  | TecnicoResponsavel             | Pessoa ou Grupo                              | Usuário (E-mail/Nome no Google)
+13  | Autor                          | Texto com uma linha                          | Usuário / Solicitante
+14  | EnvioEquipamento               | Texto com uma linha                          | Status / Logística
+15  | Atualizacao                    | Texto com uma linha                          | Log / Texto
+16  | TarefaReaberta                 | Texto com uma linha                          | Flag / Status
+17  | DataEncerramento               | Data e Hora                                  | Data / Marco Temporal
+18  | HorasUteis                     | Número                                       | Métrica / Numérico
+19  | TarefasRelacionadas            | Texto com uma linha                          | Relacionamento / Vínculo
+20  | Projeto                        | Texto com uma linha                          | Dimensão / Agrupador
+21  | HorasSegundaFase               | Texto com uma linha                          | Métrica (armazenada como texto)
+22  | Logo                           | Miniatura                                    | Mídia / Imagem
+23  | TempoLider                     | Calculado (cálculo baseado em outras colunas)| Fórmula / Campo Calculado
+24  | TempoTotalTratativa            | Calculado (cálculo baseado em outras colunas)| Fórmula / Campo Calculado
+25  | DiasCorridos                   | Calculado (cálculo baseado em outras colunas)| Fórmula / Campo Calculado
+26  | FinaisSemana                   | Calculado (cálculo baseado em outras colunas)| Fórmula / Campo Calculado
+27  | DiasUteis                      | Calculado (cálculo baseado em outras colunas)| Fórmula / Campo Calculado
+28  | HorasPrimeiraFase              | Calculado (cálculo baseado em outras colunas)| Fórmula / Campo Calculado
+29  | Prazo24h                       | Calculado (cálculo baseado em outras colunas)| Fórmula / Campo Calculado
+30  | Trigger                        | Texto com uma linha                          | Controle / Automação (Power Automate/Apps Script)
+31  | MesReferencia                  | Calculado (cálculo baseado em outras colunas)| Fórmula / Dimensão Temporal
+32  | AnoReferencia                  | Calculado (cálculo baseado em outras colunas)| Fórmula / Dimensão Temporal
+33  | ViolacaoSLA48h                 | Sim/Não                                      | Booleano (TRUE/FALSE)
+34  | StatusPrazo48h                 | Texto com uma linha                          | Status / SLA
+35  | PrazoSLA24h                    | Texto com uma linha                          | Status / SLA
+36  | UltimaInteracaoTecnico         | Data e Hora                                  | Data / Auditoria
+37  | DataEntradaPendente            | Data e Hora                                  | Data / Controle de Pausa
+38  | StatusPrazoPendente            | Texto com uma linha                          | Status / SLA
+39  | ViolacaoSLAPendente            | Sim/Não                                      | Booleano (TRUE/FALSE)
+40  | DataSaidaPendente              | Data e Hora                                  | Data / Controle de Pausa
+41  | TempoPendente                  | Calculado (cálculo baseado em outras colunas)| Fórmula / Campo Calculado
+42  | Match                          | Texto com uma linha                          | Controle / Cruzamento
+43  | AtualizacaoDataAuxiliar        | Data e Hora                                  | Data / Controle Auxiliar
+44  | Modificado                     | Data e Hora                                  | Metadado Padrão do Sistema
+45  | Criado                         | Data e Hora                                  | Metadado Padrão do Sistema
+46  | Criado por                     | Pessoa ou Grupo                              | Metadado Padrão do Sistema
+47  | Modificado por                 | Pessoa ou Grupo                              | Metadado Padrão do Sistema
+----+--------------------------------+----------------------------------------------+------------------------------------------------------------------
+
+Total de Colunas: 47
