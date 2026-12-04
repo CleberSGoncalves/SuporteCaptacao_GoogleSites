@@ -11,7 +11,7 @@
 
 - **Repositório GitHub:** `https://github.com/CleberSGoncalves/SuporteCaptacao_GoogleSites` (branch `main`)
 - **Publicação GitHub Pages (alimenta o Google Sites):** `https://clebersgoncalves.github.io/SuporteCaptacao_GoogleSites/` (servido a partir da pasta `docs/`)
-- **Google Sites Corporativo:** `https://sites.google.com/ibope.com/suportecaptacao`
+- **Google Sites Corporativo ("Suporte Captação") — Editor:** `https://sites.google.com/d/1s2CdLPpMn1pquKvFavcZef_fb-BgI3fR/edit` (ID: `1s2CdLPpMn1pquKvFavcZef_fb-BgI3fR`)
 - **Pasta Oficial no Google Drive (`@ibope.com`) — Planilhas Editáveis:**
   - `Suporte Captação - Planilhas Editáveis (Google Sheets)` ID: `1WoK1c2PqHGPTl-HFXn0AapMJVmBfQoo4` (dentro de `Suporte Captação - Legacy` ID: `1o9cDh9tl17dBod7Tq1T_vk_c40pLxA91`, compartilhada com toda a equipe `@ibope.com`).
   - **Escala de trabalho 2026 (Google Sheets ao vivo):** `1VOIcgEBtHdtMvd2nS-RzVjNE1BBCgiZGqlSohCk4eIY` (`https://docs.google.com/spreadsheets/d/1VOIcgEBtHdtMvd2nS-RzVjNE1BBCgiZGqlSohCk4eIY/edit`).
